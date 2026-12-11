@@ -1,4 +1,5 @@
 <title>GameOnn!! REMATCH</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/png" sizes="128x128" href="assets/football-favicon.png">
 <meta name="claude:search"
   content="Event website for GameOnn!! REMATCH, the second edition of Alumnate's sports-networking mixer in Lucknow on 26-27 December 2026. Visitors read the football and pickleball formats, rules and fees, join the WhatsApp community, and register through full-screen football field and pickleball court forms. Neon lime and hot pink on black, like a night-match sports poster.">
@@ -3555,6 +3556,141 @@
     border-top: 1px solid rgba(236, 239, 228, .08);
     color: var(--mute);
     letter-spacing: .14em
+  }
+
+  @media (max-width: 760px) {
+    .band {
+      padding-block: clamp(56px, 12vw, 80px)
+    }
+
+    .pin-stage {
+      position: relative;
+      top: auto;
+      height: auto;
+      min-height: 0;
+      display: block;
+      overflow: visible;
+      padding-block: 64px
+    }
+
+    #mixer,
+    #about,
+    #ruleset {
+      height: auto
+    }
+
+    #mixer .pin-stage,
+    #ruleset .pin-stage {
+      padding-block: 56px
+    }
+
+    .pin-bar {
+      display: none
+    }
+
+    .js .pin .words .wd {
+      color: var(--bone)
+    }
+
+    .js .pin .words .wd.hl {
+      color: var(--lime)
+    }
+
+    .js .pin .words .wd.hp {
+      color: var(--pink)
+    }
+
+    .js .pin .verb,
+    .js .pin .motto {
+      opacity: 1;
+      transform: none
+    }
+
+    .js .ruleset-text .wd {
+      -webkit-text-stroke-color: transparent
+    }
+
+    .countdown {
+      width: min(100%, 360px);
+      justify-content: center;
+      gap: 6px
+    }
+
+    .cd {
+      flex: 1;
+      min-width: 0;
+      padding: 8px 5px 7px
+    }
+
+    .cd b {
+      font-size: clamp(1.7rem, 8vw, 2.2rem)
+    }
+
+    .cd span {
+      font-size: .54rem;
+      letter-spacing: .12em
+    }
+
+    .arena-tag {
+      right: calc(env(safe-area-inset-right, 0px) + 76px);
+      font-size: .58rem;
+      letter-spacing: .1em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .arena-close {
+      width: 44px;
+      height: 44px
+    }
+
+    .arena .scroller {
+      padding-right: max(14px, env(safe-area-inset-right, 0px));
+      padding-left: max(14px, env(safe-area-inset-left, 0px));
+      padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 24px)
+    }
+
+    .form-card {
+      padding: 22px 16px;
+      border-radius: 22px
+    }
+
+    .pay .box {
+      max-height: calc(100dvh - 24px);
+      padding: 22px 18px;
+      border-radius: 24px
+    }
+
+    .pay-acts .btn {
+      flex: 1 1 100%;
+      justify-content: center
+    }
+  }
+
+  @media (max-width: 380px) {
+    .countdown {
+      gap: 4px
+    }
+
+    .cd {
+      padding-right: 3px;
+      padding-left: 3px
+    }
+
+    .cd b {
+      font-size: 1.55rem
+    }
+
+    .cd span {
+      font-size: .5rem;
+      letter-spacing: .08em
+    }
+
+    .hero-ctas .btn {
+      width: 100%;
+      justify-content: center
+    }
   }
 
   .toast {
